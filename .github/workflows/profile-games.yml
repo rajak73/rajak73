@@ -60,6 +60,14 @@ jobs:
           } >> "$GITHUB_OUTPUT"
           echo "Today's game: $label ($game)"
 
+      # Runs before Snake: the Snake step runs in Docker as root and would leave dist/ unwritable.
+      - name: Arcade games
+        if: steps.pick.outputs.arcade != ''
+        uses: abozanona/pacman-contribution-graph@7332e1de7903ab780c3692a4127a59cc13872daa # v5.3.2
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: ${{ steps.pick.outputs.arcade }}
+
       - name: Snake
         if: steps.pick.outputs.snake == 'true'
         uses: Platane/snk@v3
@@ -68,13 +76,6 @@ jobs:
           outputs: |
             dist/snake-contribution-graph.svg
             dist/snake-contribution-graph-dark.svg?palette=github-dark
-
-      - name: Arcade games
-        if: steps.pick.outputs.arcade != ''
-        uses: abozanona/pacman-contribution-graph@7332e1de7903ab780c3692a4127a59cc13872daa # v5.3.2
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          games: ${{ steps.pick.outputs.arcade }}
 
       - name: Publish today's game under a fixed name
         env:
