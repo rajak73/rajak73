@@ -7,6 +7,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
@@ -18,10 +19,12 @@
 
 ## About me
 
-- 🎓 M.Tech in Computer Science & Engineering, University of Lucknow (2025); CSE at NIT Patna
-- 💼 3+ years of building my own products, plus about a year of industry work
-- 🛠️ I like owning a product from schema to release: auth, multi-tenancy, payments, tests and CI
-- 🧮 I also write machine-checked proofs in Lean 4 with Mathlib
+- 💼 Associate Software Engineer at NxtWave, building full-stack web applications
+- 🎓 B.Tech in Computer Science, NIT Patna (2026)
+- 🛠️ I like owning a product from schema to release: auth, multi-tenancy, offline sync, tests and CI
+- 🧠 I also evaluate and write benchmark tasks for AI models across coding, maths, physics and chemistry
+- 🏆 1,200+ problems solved in competitive programming · CodeChef 1676 (3★) · Codeforces 1372
+- 🧮 I write machine-checked proofs in Lean 4 with Mathlib
 - 🤝 I contribute fixes to open-source projects like Weblate, WXT, Decap CMS and AlaSQL
 
 ## 🚀 Live products
@@ -54,7 +57,7 @@
 
 ## 🧰 Tools I reach for
 
-`TypeScript` · `JavaScript` · `Node.js` · `Express` · `React` · `Next.js` · `Python` · `FastAPI` · `PostgreSQL` · `MongoDB` · `Prisma` · `Redis` · `Docker` · `Tailwind CSS` · `Jest` · `Vitest` · `Playwright` · `GitHub Actions` · `Lean 4`
+`C++` · `TypeScript` · `JavaScript` · `Node.js` · `Express` · `React` · `Next.js` · `Python` · `FastAPI` · `PostgreSQL` · `MongoDB` · `Prisma` · `Redis` · `Docker` · `Tailwind CSS` · `Jest` · `Vitest` · `Playwright` · `GitHub Actions` · `Lean 4`
 
 ---
 
