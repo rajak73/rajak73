@@ -1,20 +1,11 @@
-<h1 align="center">Hi, I'm Raja 👋</h1>
-
 <p align="center">
-  <b>Full-stack software developer</b> · TypeScript, Node.js, React, Next.js and Python<br/>
-  I build SaaS products end to end, from the database and API to the dashboard and the deploy.
+  <img src="./assets/header.svg" alt="Hi, I'm Raja. Full-stack software engineer building SaaS products end to end." width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma"/>
+  <a href="https://github.com/rajak73?tab=repositories"><img src="https://img.shields.io/badge/Projects-15%2B-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
+  <img src="https://img.shields.io/badge/Problems_solved-1200%2B-3b82f6?style=for-the-badge&logo=codechef&logoColor=white" alt="Problems solved"/>
+  <img src="https://img.shields.io/badge/Open_source_PRs-5-ec4899?style=for-the-badge&logo=git&logoColor=white" alt="Open-source PRs"/>
 </p>
 
 ## About me
@@ -55,10 +46,28 @@
 - **Decap CMS** · [#8119](https://github.com/decaporg/decap-cms/pull/8119) Let widgets set a default value for new entries
 - **AlaSQL** · [#3218](https://github.com/AlaSQL/alasql/pull/3218) Fix `SHOW COLUMNS` and `ALTER TABLE` on IndexedDB tables
 
-## 🧰 Tools I reach for
+## 🧰 Tech I work with
 
-`C++` · `TypeScript` · `JavaScript` · `Node.js` · `Express` · `React` · `Next.js` · `Python` · `FastAPI` · `PostgreSQL` · `MongoDB` · `Prisma` · `Redis` · `Docker` · `Tailwind CSS` · `Jest` · `Vitest` · `Playwright` · `GitHub Actions` · `Lean 4`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,c,ts,js,python,nodejs,express,react,nextjs,tailwind&perline=10" alt="C++, C, TypeScript, JavaScript, Python, Node.js, Express, React, Next.js, Tailwind CSS"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,redis,fastapi,pytorch,docker,githubactions,linux,git&perline=10" alt="PostgreSQL, MongoDB, Prisma, Redis, FastAPI, PyTorch, Docker, GitHub Actions, Linux, Git"/>
+</p>
 
----
+<p align="center">Also: <code>Lean 4</code> · <code>Jest</code> · <code>Vitest</code> · <code>Playwright</code> · <code>Expo</code></p>
+
+## 🐍 Contribution snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rajak73/rajak73/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rajak73/rajak73/output/github-snake.svg"/>
+    <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/rajak73/rajak73/output/github-snake.svg"/>
+  </picture>
+</p>
 
 <p align="center">💬 Open to collaborating on product and AI projects. Feel free to open an issue on any repo.</p>
+
+<p align="center">
+  <img src="./assets/footer.svg" alt="Thanks for stopping by" width="100%"/>
+</p>
