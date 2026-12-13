@@ -1,27 +1,61 @@
-# Hi, I'm Raja 👋
+<h1 align="center">Hi, I'm Raja 👋</h1>
 
-I build web apps and AI-powered automation tools — mostly TypeScript, Node.js and Python.
+<p align="center">
+  <b>Full-stack software developer</b> · TypeScript, Node.js, React, Next.js and Python<br/>
+  I build SaaS products end to end, from the database and API to the dashboard and the deploy.
+</p>
 
-### What I'm working on
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma"/>
+</p>
 
-- **[LeadOS](https://github.com/rajak73/LeadOS)** — an AI-powered revenue operating system.
-- **[leadon-crm](https://github.com/rajak73/leadon-crm)** — multi-tenant CRM and social lead automation: capture leads from Instagram, WhatsApp, web and referrals, manage pipelines and automate follow-ups.
-- **[bharatsales-ai](https://github.com/rajak73/bharatsales-ai)** — AI for sales workflows.
-- **[secret-leak-detector](https://github.com/rajak73/secret-leak-detector)** — scanning codebases for leaked credentials.
+## About me
 
-### A few other projects
+- 🎓 M.Tech in Computer Science & Engineering, University of Lucknow (2025); CSE at NIT Patna
+- 💼 3+ years of building my own products, plus about a year of industry work
+- 🛠️ I like owning a product from schema to release: auth, multi-tenancy, payments, tests and CI
+- 🧮 I also write machine-checked proofs in Lean 4 with Mathlib
+- 🤝 I contribute fixes to open-source projects like Weblate, WXT, Decap CMS and AlaSQL
 
-| Project | What it is |
-| --- | --- |
-| [liverating-cricket-app](https://github.com/rajak73/liverating-cricket-app) | 🏏 Real-time cricket rating platform with live updates and an analytics dashboard |
-| [luminous-studio](https://github.com/rajak73/luminous-studio) | Photography studio portfolio and booking site with an admin CMS |
-| [quiz-app](https://github.com/rajak73/quiz-app) | Quiz app with authentication and test features |
-| [Recommendation System](https://github.com/rajak73/Recommendation-System-with-Association-Rule-Mining-Contrastive-Learning) | Association rule mining and contrastive learning experiments |
+## 🚀 Live products
 
-### Tools I reach for
+| Product | What it does | Built with |
+| --- | --- | --- |
+| **[BharatSales AI](https://bharatsales-ai-web.vercel.app)** · [code](https://github.com/rajak73/bharatsales-ai) | Field-sales and distributor management SaaS for Indian businesses: orders, FEFO inventory, beat plans, attendance, collections and a live map, with an offline-first Android app and PWA | TypeScript · Express 5 · MongoDB · React 19 · Expo · Turborepo |
+| **[Quiz World](https://majestic-praline-3d0121.netlify.app)** · [code](https://github.com/rajak73/quiz-app) | Free quiz app: study your own question banks, or create personal, group and public tests with join codes and a leaderboard | Node.js · Express · MongoDB · JWT · Vanilla JS · Jest |
+| **[Savitri Saw Mill](https://savitrisawmill.lovable.app)** · [code](https://github.com/rajak73/savitrisawmill) | Website for a timber sawmill: products, services, gallery and an enquiry form | TanStack Start · React 19 · Tailwind CSS v4 · shadcn/ui |
 
-`TypeScript` · `JavaScript` · `Node.js` · `Python` · `React` · `MongoDB` · `Docker` · `FFmpeg`
+## 🧩 More projects
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [Guidance OS](https://github.com/rajak73/AI_Assessment_Helper) | Multi-tenant SaaS where an AI mentor runs live assignment-guidance sessions: scheduling, roster invites, reminders, voice and reports | Next.js 16 · Prisma · PostgreSQL · Claude API · LiveKit |
+| [LeadOS](https://github.com/rajak73/LeadOS) | CRM with leads, a kanban deals pipeline, tasks, automation and AI lead scoring | Express 5 · Prisma · PostgreSQL · React 19 · Turborepo |
+| [SkillMatch](https://github.com/rajak73/AI_FF) | Job and internship discovery with resume parsing and skill-fit matching, ingesting live jobs from public job boards | FastAPI · PostgreSQL + pgvector · Redis · Next.js |
+| [Workforce Intelligence](https://github.com/rajak73/tracksheet) | Role-based worklog and analytics platform for university instructors, with AI daily summaries and about 90 integration tests | Next.js · Prisma · PostgreSQL · Vitest |
+| [Lean Proofbook](https://github.com/rajak73/Welcome-in-SDE-world) | Discrete-maths proofs and verified list algorithms, every theorem checked by Lean | Lean 4 · Mathlib |
+| [Luminous Studio](https://github.com/rajak73/luminous-studio) | Photography studio portfolio and booking site with an admin CMS | React · Express · MongoDB |
+| [PrecisionRec](https://github.com/rajak73/Recommendation-System-with-Association-Rule-Mining-Contrastive-Learning) | Research notebook: association rules and contrastive item embeddings for next-item recommendation | Python · PyTorch · pandas |
+
+## 🌍 Open-source contributions
+
+- **Weblate** · [#23474](https://github.com/WeblateOrg/weblate/pull/23474) Track flag changes when adding an existing glossary term (merged ✅)
+- **Weblate** · [#23502](https://github.com/WeblateOrg/weblate/pull/23502) Reject untranslatable and forbidden flags when adding a glossary term
+- **WXT** · [#2814](https://github.com/wxt-dev/wxt/pull/2814) Watch several storage keys with one `storage.watch` call
+- **Decap CMS** · [#8119](https://github.com/decaporg/decap-cms/pull/8119) Let widgets set a default value for new entries
+- **AlaSQL** · [#3218](https://github.com/AlaSQL/alasql/pull/3218) Fix `SHOW COLUMNS` and `ALTER TABLE` on IndexedDB tables
+
+## 🧰 Tools I reach for
+
+`TypeScript` · `JavaScript` · `Node.js` · `Express` · `React` · `Next.js` · `Python` · `FastAPI` · `PostgreSQL` · `MongoDB` · `Prisma` · `Redis` · `Docker` · `Tailwind CSS` · `Jest` · `Vitest` · `Playwright` · `GitHub Actions` · `Lean 4`
 
 ---
 
-💬 Open to collaborating on automation and AI side projects.
+<p align="center">💬 Open to collaborating on product and AI projects. Feel free to open an issue on any repo.</p>
