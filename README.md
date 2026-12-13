@@ -56,15 +56,25 @@
 
 <p align="center">Also: <code>Lean 4</code> · <code>Jest</code> · <code>Vitest</code> · <code>Playwright</code> · <code>Expo</code></p>
 
-## 🐍 Contribution snake
+## 🎮 Game of the day
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rajak73/rajak73/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rajak73/rajak73/output/github-snake.svg"/>
-    <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/rajak73/rajak73/output/github-snake.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rajak73/rajak73/output/game-of-the-day-label-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rajak73/rajak73/output/game-of-the-day-label.svg"/>
+    <img alt="Today's game" src="https://raw.githubusercontent.com/rajak73/rajak73/output/game-of-the-day-label.svg"/>
   </picture>
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rajak73/rajak73/output/game-of-the-day-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rajak73/rajak73/output/game-of-the-day.svg"/>
+    <img alt="A game playing on my GitHub contribution graph" src="https://raw.githubusercontent.com/rajak73/rajak73/output/game-of-the-day.svg"/>
+  </picture>
+</p>
+
+<p align="center"><sub>Sun 🐍 Snake · Mon 👻 Pac-Man · Tue 🧱 Breakout · Wed 🚀 Galaga · Thu 🫧 Puzzle Bobble · Fri 💣 Bomberman · Sat 💠 Minesweeper</sub></p>
 
 <p align="center">💬 Open to collaborating on product and AI projects. Feel free to open an issue on any repo.</p>
 

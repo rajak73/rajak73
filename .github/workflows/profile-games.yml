@@ -1,0 +1,107 @@
+name: Game of the day
+
+# One game eats the contribution graph each day, repeating every week (India time):
+# Sun Snake · Mon Pac-Man · Tue Breakout · Wed Galaga · Thu Puzzle Bobble · Fri Bomberman · Sat Minesweeper
+on:
+  schedule:
+    - cron: "31 18 * * *" # 00:01 in India, right after the day changes
+  workflow_dispatch:
+    inputs:
+      game:
+        description: "Force one game (snake, pacman, breakout, galaga, puzzle-bobble, bomberman, minesweeper). Leave empty for today's."
+        required: false
+        default: ""
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: game-of-the-day-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Pick today's game
+        id: pick
+        env:
+          FORCED: ${{ inputs.game }}
+          PREVIEW: ${{ github.ref != 'refs/heads/main' }}
+        run: |
+          games=(snake pacman breakout galaga puzzle-bobble bomberman minesweeper)
+          labels=("Snake" "Pac-Man" "Breakout" "Galaga" "Puzzle Bobble" "Bomberman" "Minesweeper")
+          day=$(TZ=Asia/Kolkata date +%w)   # 0 = Sunday ... 6 = Saturday
+          game=${games[$day]}
+          if [ -n "$FORCED" ]; then game="$FORCED"; fi
+          label=""
+          for i in "${!games[@]}"; do
+            if [ "${games[$i]}" = "$game" ]; then label="${labels[$i]}"; fi
+          done
+          if [ -z "$label" ]; then echo "Unknown game: $game" >&2; exit 1; fi
+          if [ "$PREVIEW" = "true" ]; then
+            arcade="pacman,breakout,galaga,puzzle-bobble,bomberman,minesweeper"
+            snake=true
+          elif [ "$game" = "snake" ]; then
+            arcade=""
+            snake=true
+          else
+            arcade="$game"
+            snake=false
+          fi
+          {
+            echo "game=$game"
+            echo "label=$label"
+            echo "arcade=$arcade"
+            echo "snake=$snake"
+          } >> "$GITHUB_OUTPUT"
+          echo "Today's game: $label ($game)"
+
+      # Runs before Snake: the Snake step runs in Docker as root and would leave dist/ unwritable.
+      - name: Arcade games
+        if: steps.pick.outputs.arcade != ''
+        uses: abozanona/pacman-contribution-graph@7332e1de7903ab780c3692a4127a59cc13872daa # v5.3.2
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: ${{ steps.pick.outputs.arcade }}
+
+      - name: Snake
+        if: steps.pick.outputs.snake == 'true'
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-contribution-graph.svg
+            dist/snake-contribution-graph-dark.svg?palette=github-dark
+
+      - name: Publish today's game under a fixed name
+        env:
+          GAME: ${{ steps.pick.outputs.game }}
+          LABEL: ${{ steps.pick.outputs.label }}
+        run: |
+          sudo chown -R "$(id -u)" dist 2>/dev/null || true
+          cp "dist/${GAME}-contribution-graph.svg" dist/game-of-the-day.svg
+          cp "dist/${GAME}-contribution-graph-dark.svg" dist/game-of-the-day-dark.svg
+          for theme in light dark; do
+            if [ "$theme" = dark ]; then fg="#e6edf3"; sub="#8b949e"; out=dist/game-of-the-day-label-dark.svg
+            else fg="#1f2328"; sub="#59636e"; out=dist/game-of-the-day-label.svg; fi
+            cat > "$out" <<SVG
+          <svg xmlns="http://www.w3.org/2000/svg" width="420" height="44" viewBox="0 0 420 44">
+            <text x="210" y="20" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="${fg}">🎮 Today's game: ${LABEL}</text>
+            <text x="210" y="38" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="${sub}">A new game every day of the week</text>
+          </svg>
+          SVG
+          done
+          ls -la dist
+
+      - name: Push to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: ${{ github.ref == 'refs/heads/main' && 'output' || 'output-preview' }}
+          build_dir: dist
+          commit_message: "chore: game of the day (${{ steps.pick.outputs.label }})"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
