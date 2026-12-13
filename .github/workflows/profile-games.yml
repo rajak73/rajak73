@@ -12,7 +12,7 @@ on:
         required: false
         default: ""
   push:
-    branches: [main, claude/profile-games]
+    branches: [main]
 
 permissions:
   contents: write
