@@ -3,8 +3,15 @@ name: Game of the day
 # One game eats the contribution graph each day, repeating every week (India time):
 # Sun Snake · Mon Pac-Man · Tue Breakout · Wed Galaga · Thu Puzzle Bobble · Fri Bomberman · Sat Minesweeper
 on:
+  # GitHub sometimes skips or delays a scheduled run, so the day's game is
+  # regenerated a few times. Every run picks the game by today's date in India,
+  # so extra runs on the same day change nothing.
   schedule:
-    - cron: "31 18 * * *" # 00:01 in India, right after the day changes
+    - cron: "31 18 * * *" # 00:01 India time, right after the day changes
+    - cron: "47 19 * * *" # 01:17 India time
+    - cron: "13 22 * * *" # 03:43 India time
+    - cron: "29 2 * * *"  # 07:59 India time
+    - cron: "41 6 * * *"  # 12:11 India time
   workflow_dispatch:
     inputs:
       game:
