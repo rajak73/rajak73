@@ -22,7 +22,7 @@ on:
         required: false
         default: ""
   push:
-    branches: [main, claude/profile-expert]
+    branches: [main]
 
 permissions:
   contents: write
