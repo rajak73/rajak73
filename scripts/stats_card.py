@@ -67,7 +67,8 @@ def summarize(data: dict) -> dict:
             entry[0] += edge["size"]
     total = sum(v[0] for v in sizes.values()) or 1
     top = sorted(sizes.items(), key=lambda kv: kv[1][0], reverse=True)[:6]
-    langs = [(name, val[1], val[0] / total * 100) for name, val in top]
+    short = {"Jupyter Notebook": "Jupyter", "Dockerfile": "Docker"}
+    langs = [(short.get(name, name), val[1], val[0] / total * 100) for name, val in top]
     return {
         "contributions": cc["contributionCalendar"]["totalContributions"],
         "commits": cc["totalCommitContributions"],
@@ -139,7 +140,7 @@ def render(s: dict, theme: str) -> str:
             f'<g class="fade" style="animation-delay:{0.4 + 0.1 * i:.1f}s">'
             f'<circle cx="{x + 6}" cy="{y - 5}" r="6" fill="{color}"/>'
             f'<text x="{x + 20}" y="{y}" font-family="{font}" font-size="14" fill="{t["value"]}">{escape(name)}</text>'
-            f'<text x="{x + 180}" y="{y}" text-anchor="end" font-family="{font}" font-size="13" fill="{t["text"]}">{pct:.1f}%</text></g>'
+            f'<text x="{x + 195}" y="{y}" text-anchor="end" font-family="{font}" font-size="13" fill="{t["text"]}">{pct:.1f}%</text></g>'
         )
     out.append("</svg>")
     return "\n".join(out)
