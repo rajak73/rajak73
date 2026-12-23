@@ -18,6 +18,43 @@
 - 🧮 I write machine-checked proofs in Lean 4 with Mathlib
 - 🤝 I contribute fixes to open-source projects like Weblate, WXT, Decap CMS and AlaSQL
 
+## 📊 GitHub at a glance
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rajak73/rajak73/output/stats-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rajak73/rajak73/output/stats.svg"/>
+    <img alt="Live GitHub stats: contributions, commits, pull requests, repositories and languages" src="https://raw.githubusercontent.com/rajak73/rajak73/output/stats.svg" width="100%"/>
+  </picture>
+</p>
+
+## 🏗️ Featured build: BharatSales AI
+
+A multi-tenant field-sales platform with three clients on one API. Reps keep working with no signal, and their changes sync when they're back online.
+
+```mermaid
+flowchart LR
+  subgraph Clients
+    W["Web dashboard<br/>React 19 + Vite"]
+    P["Field PWA<br/>IndexedDB offline queue"]
+    A["Android app<br/>Expo + SQLite offline queue"]
+  end
+  W --> C
+  P --> C
+  A --> C
+  C["Shared API client<br/>JWT over HTTPS"] --> API
+  API["Express 5 API · TypeScript<br/>auth → RBAC → audit → Zod"] --> DB[("MongoDB replica set<br/>transactions + GridFS")]
+  API --> J["Scheduled jobs<br/>node-cron"]
+```
+
+- **Multi-tenant with five roles** and a sales hierarchy that limits each manager to their own team
+- **Offline first:** the Android app and the PWA queue work locally and sync it back, with orders, dispatch and collections written in MongoDB transactions
+- **Hardened request path:** helmet, an allow-listed CORS, a NoSQL-injection guard and rate limiting run before authentication, permission checks, audit logging and Zod validation
+- **Monorepo:** pnpm and Turborepo, with shared packages for business rules, permissions, validation, i18n and the API client
+- **Tested end to end:** Jest and Supertest against an in-memory MongoDB, Playwright for the browser, all in GitHub Actions
+
+→ [Live app](https://bharatsales-ai-web.vercel.app) · [Code and full architecture notes](https://github.com/rajak73/bharatsales-ai)
+
 ## 🚀 Live products
 
 | Product | What it does | Built with |
@@ -55,6 +92,16 @@
 </p>
 
 <p align="center">Also: <code>Lean 4</code> · <code>Jest</code> · <code>Vitest</code> · <code>Playwright</code> · <code>Expo</code></p>
+
+## 📈 Contribution skyline
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rajak73/rajak73/output/skyline-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rajak73/rajak73/output/skyline.svg"/>
+    <img alt="My GitHub contributions as a 3D skyline" src="https://raw.githubusercontent.com/rajak73/rajak73/output/skyline.svg" width="100%"/>
+  </picture>
+</p>
 
 ## 🎮 Game of the day
 
