@@ -55,6 +55,29 @@ flowchart LR
 
 → [Live app](https://bharatsales-ai-web.vercel.app) · [Code and full architecture notes](https://github.com/rajak73/bharatsales-ai)
 
+## 🧠 Featured build: Guidance OS
+
+A multi-tenant SaaS where an AI mentor runs live assignment-guidance sessions. A mentor describes the assignment and the job role once, and the platform schedules the session, invites students, answers their questions and writes the report.
+
+```mermaid
+flowchart LR
+  M["Mentor / admin<br/>signed in"] --> G
+  S["Student<br/>invite link"] --> G
+  G["Next.js 16 app<br/>route guard + tenant checks"] --> L
+  L["Domain modules<br/>AI mentor · voice · reminders · lifecycle"] --> DB[("PostgreSQL<br/>Prisma 7")]
+  L --> AI["Claude API<br/>simulated fallback"]
+  L --> V["Deepgram + ElevenLabs<br/>speech in and out"]
+  CR["Cron call"] --> L
+```
+
+- **Tenant isolation in every route:** each record carries its organization, and every API route checks it against the signed-in user
+- **Runs with zero paid keys:** Claude, email, SMS and meetings each switch from a simulated path to the real service once its key is set
+- **Guarded spend:** the endpoints that cost money per call need a valid invite code or a sign-in, and are rate limited
+- **Idempotent background work:** one cron call sends only the reminders not yet sent, then moves sessions from scheduled to live to completed and writes each report once
+- **Built for an AI in the room:** LiveKit was picked over Meet or Zoom because it supports agents natively
+
+→ [Code and full architecture notes](https://github.com/rajak73/AI_Assessment_Helper/blob/main/docs/ARCHITECTURE.md)
+
 ## 🚀 Live products
 
 | Product | What it does | Built with |
@@ -67,7 +90,6 @@ flowchart LR
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [Guidance OS](https://github.com/rajak73/AI_Assessment_Helper) | Multi-tenant SaaS where an AI mentor runs live assignment-guidance sessions: scheduling, roster invites, reminders, voice and reports | Next.js 16 · Prisma · PostgreSQL · Claude API · LiveKit |
 | [LeadOS](https://github.com/rajak73/LeadOS) | CRM with leads, a kanban deals pipeline, tasks, automation and AI lead scoring | Express 5 · Prisma · PostgreSQL · React 19 · Turborepo |
 | [SkillMatch](https://github.com/rajak73/AI_FF) | Job and internship discovery with resume parsing and skill-fit matching, ingesting live jobs from public job boards | FastAPI · PostgreSQL + pgvector · Redis · Next.js |
 | [Workforce Intelligence](https://github.com/rajak73/tracksheet) | Role-based worklog and analytics platform for university instructors, with AI daily summaries and about 90 integration tests | Next.js · Prisma · PostgreSQL · Vitest |
