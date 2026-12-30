@@ -26,8 +26,20 @@
 | Product | What it does | Built with |
 | --- | --- | --- |
 | **[BharatSales AI](https://bharatsales-ai-web.vercel.app)** · [code](https://github.com/rajak73/bharatsales-ai) | Field-sales and distributor management SaaS for Indian businesses: orders, FEFO inventory, beat plans, attendance, collections and a live map, with an offline-first Android app and PWA | TypeScript · Express 5 · MongoDB · React 19 · Expo · Turborepo |
+| **[LeadOS CRM](https://leadon-crm-web.vercel.app)** · [code](https://github.com/rajak73/leadon-crm) | CRM for small businesses that sell on Instagram: leads, a kanban pipeline, tasks, AI lead scoring, if/then workflows and an Instagram DM and comment inbox with AI replies | TypeScript · Express 5 · Prisma · PostgreSQL · React 19 |
 | **[Quiz World](https://majestic-praline-3d0121.netlify.app)** · [code](https://github.com/rajak73/quiz-app) | Free quiz app: study your own question banks, or create personal, group and public tests with join codes and a leaderboard | Node.js · Express · MongoDB · JWT · Vanilla JS · Jest |
 | **[Savitri Saw Mill](https://savitrisawmill.lovable.app)** · [code](https://github.com/rajak73/savitrisawmill) | Website for a timber sawmill: products, services, gallery and an enquiry form | TanStack Start · React 19 · Tailwind CSS v4 · shadcn/ui |
+
+## 🤝 Build these with me
+
+These four are open for contributions. Every issue says what to change, which files to read, when it is done and how to test it, so you can start without waiting for me. Read the [contributing guide](https://github.com/rajak73/.github/blob/main/CONTRIBUTING.md), or browse [every good first issue](https://github.com/search?q=user%3Arajak73+label%3A%22good+first+issue%22+state%3Aopen&type=issues).
+
+| Project | Stack | Start here | Ask or suggest |
+| --- | --- | --- | --- |
+| [BharatSales AI](https://github.com/rajak73/bharatsales-ai) | TypeScript · Express 5 · MongoDB · React 19 · Expo | [![good first](https://img.shields.io/github/issues/rajak73/bharatsales-ai/good%20first%20issue?label=good%20first&color=7057ff)](https://github.com/rajak73/bharatsales-ai/contribute) [![help wanted](https://img.shields.io/github/issues/rajak73/bharatsales-ai/help%20wanted?label=help%20wanted&color=008672)](https://github.com/rajak73/bharatsales-ai/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) | [Discussions](https://github.com/rajak73/bharatsales-ai/discussions) |
+| [LeadOS CRM](https://github.com/rajak73/leadon-crm) | TypeScript · Express 5 · Prisma · PostgreSQL · React 19 | [![good first](https://img.shields.io/github/issues/rajak73/leadon-crm/good%20first%20issue?label=good%20first&color=7057ff)](https://github.com/rajak73/leadon-crm/contribute) [![help wanted](https://img.shields.io/github/issues/rajak73/leadon-crm/help%20wanted?label=help%20wanted&color=008672)](https://github.com/rajak73/leadon-crm/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) | [Discussions](https://github.com/rajak73/leadon-crm/discussions) |
+| [SkillMatch](https://github.com/rajak73/AI_FF) | Python · FastAPI · PostgreSQL + pgvector · Next.js | [![good first](https://img.shields.io/github/issues/rajak73/AI_FF/good%20first%20issue?label=good%20first&color=7057ff)](https://github.com/rajak73/AI_FF/contribute) [![help wanted](https://img.shields.io/github/issues/rajak73/AI_FF/help%20wanted?label=help%20wanted&color=008672)](https://github.com/rajak73/AI_FF/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) | [Discussions](https://github.com/rajak73/AI_FF/discussions) |
+| [Quiz World](https://github.com/rajak73/quiz-app) | JavaScript · Node.js · Express · MongoDB · Jest | [![good first](https://img.shields.io/github/issues/rajak73/quiz-app/good%20first%20issue?label=good%20first&color=7057ff)](https://github.com/rajak73/quiz-app/contribute) [![help wanted](https://img.shields.io/github/issues/rajak73/quiz-app/help%20wanted?label=help%20wanted&color=008672)](https://github.com/rajak73/quiz-app/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) | [Discussions](https://github.com/rajak73/quiz-app/discussions) |
 
 ## 🏗️ Featured build: BharatSales AI
 
@@ -83,12 +95,24 @@ flowchart LR
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [LeadOS](https://github.com/rajak73/LeadOS) | CRM with leads, a kanban deals pipeline, tasks, automation and AI lead scoring | Express 5 · Prisma · PostgreSQL · React 19 · Turborepo |
 | [SkillMatch](https://github.com/rajak73/AI_FF) | Job and internship discovery with resume parsing and skill-fit matching, ingesting live jobs from public job boards | FastAPI · PostgreSQL + pgvector · Redis · Next.js |
 | [Workforce Intelligence](https://github.com/rajak73/tracksheet) | Role-based worklog and analytics platform for university instructors, with AI daily summaries and about 90 integration tests | Next.js · Prisma · PostgreSQL · Vitest |
 | [Lean Proofbook](https://github.com/rajak73/Welcome-in-SDE-world) | Discrete-maths proofs and verified list algorithms, every theorem checked by Lean | Lean 4 · Mathlib |
 | [Luminous Studio](https://github.com/rajak73/luminous-studio) | Photography studio portfolio and booking site with an admin CMS | React · Express · MongoDB |
 | [PrecisionRec](https://github.com/rajak73/Recommendation-System-with-Association-Rule-Mining-Contrastive-Learning) | Research notebook: association rules and contrastive item embeddings for next-item recommendation | Python · PyTorch · pandas |
+
+## 🔧 Small tools
+
+| Tool | What it does |
+| --- | --- |
+| [pushfuse](https://github.com/rajak73/pushfuse) | A fuse for your CI bill: shows what one push can cost on GitHub Actions, and stops coding agents that push too often. Try `npx github:rajak73/pushfuse scan` in any repo |
+| [Readback](https://rajak73.github.io/readback/) · [code](https://github.com/rajak73/readback) | Reads a translated novel back in the author's language and ranks the lines a native reader should check first |
+| [Visit Check](https://rajak73.github.io/visit-check/) · [code](https://github.com/rajak73/visit-check) | Checks US home care claims against visit records before billing, using Missouri's published reasons |
+| [Solar Care](https://rajak73.github.io/solar-care/) · [code](https://github.com/rajak73/solar-care) | Shows a rooftop solar installer in India which homes need attention today: open complaints, weak systems and visits due |
+| [Origin Check](https://rajak73.github.io/origin-check/) · [code](https://github.com/rajak73/origin-check) | Checks whether goods meet the India-UK trade deal's origin rule, and shows the working |
+| [Invoice Finder](https://rajak73.github.io/invoice-finder/) · [code](https://github.com/rajak73/invoice-finder) | Finds invoices that never reached a customer's payment website, or got stuck there |
+
+<sub>The last four are early versions, tested only on made-up data. They open in the browser with nothing to install.</sub>
 
 ## 🌍 Open-source contributions
 
@@ -149,7 +173,7 @@ flowchart LR
 
 </details>
 
-<p align="center">💬 Open to collaborating on product and AI projects. Feel free to open an issue on any repo.</p>
+<p align="center">💬 Want to build something together? Pick an issue from <a href="#-build-these-with-me">the table above</a>, or start a discussion on any of those repos.</p>
 
 <p align="center">
   <img src="./assets/footer.svg" alt="Thanks for stopping by" width="100%"/>
