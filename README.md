@@ -112,7 +112,6 @@ flowchart LR
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [SkillMatch](https://github.com/rajak73/AI_FF) | Job and internship discovery with resume parsing and skill-fit matching, ingesting live jobs from public job boards | FastAPI · PostgreSQL + pgvector · Redis · Next.js |
-| [Workforce Intelligence](https://github.com/rajak73/tracksheet) | Role-based worklog and analytics platform for university instructors, with AI daily summaries and about 90 integration tests | Next.js · Prisma · PostgreSQL · Vitest |
 | [Lean Proofbook](https://github.com/rajak73/Welcome-in-SDE-world) | Discrete-maths proofs and verified list algorithms, every theorem checked by Lean | Lean 4 · Mathlib |
 | [Luminous Studio](https://github.com/rajak73/luminous-studio) | Photography studio portfolio and booking site with an admin CMS | React · Express · MongoDB |
 | [PrecisionRec](https://github.com/rajak73/Recommendation-System-with-Association-Rule-Mining-Contrastive-Learning) | Research notebook: association rules and contrastive item embeddings for next-item recommendation | Python · PyTorch · pandas |
