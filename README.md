@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/rajak73?tab=repositories"><img src="https://img.shields.io/badge/Projects-15%2B-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
   <img src="https://img.shields.io/badge/Problems_solved-1200%2B-3b82f6?style=for-the-badge&logo=codechef&logoColor=white" alt="Problems solved"/>
-  <img src="https://img.shields.io/badge/Open_source_PRs-5_%C2%B7_2_merged-ec4899?style=for-the-badge&logo=git&logoColor=white" alt="Open-source PRs: 5, 2 merged"/>
+  <img src="https://img.shields.io/badge/Open_source_PRs-5_%C2%B7_3_merged-ec4899?style=for-the-badge&logo=git&logoColor=white" alt="Open-source PRs: 5, 3 merged"/>
 </p>
 
 <!-- CONTACT LINKS: add email, LinkedIn, resume, CodeChef and Codeforces badges here
@@ -20,6 +20,20 @@
 - 🏆 1,200+ problems solved in competitive programming · CodeChef 1676 (3★) · Codeforces 1372
 - 🧮 I write machine-checked proofs in Lean 4 with Mathlib
 - 🤝 I contribute fixes to open-source projects like Weblate, WXT, Decap CMS and AlaSQL
+
+## 🆕 Just released: pushfuse
+
+**[pushfuse](https://github.com/marketplace/actions/pushfuse)** is a spending fuse for GitHub Actions. Coding agents push all day, and every push can start your whole pipeline. pushfuse shows what one push can cost, and stops a branch that goes over its budget.
+
+[![On GitHub Marketplace](https://img.shields.io/badge/GitHub_Marketplace-pushfuse-f97316?logo=github&logoColor=white)](https://github.com/marketplace/actions/pushfuse) [![Latest release](https://img.shields.io/github/v/release/rajak73/pushfuse?label=release&color=3b82f6)](https://github.com/rajak73/pushfuse/releases/latest) [![CI](https://github.com/rajak73/pushfuse/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rajak73/pushfuse/actions/workflows/ci.yml)
+
+Try it in any repository that uses GitHub Actions. This command only reads your workflow files and changes nothing:
+
+```sh
+npx github:rajak73/pushfuse scan
+```
+
+→ [Add it to a workflow](https://github.com/marketplace/actions/pushfuse) · [Code and docs](https://github.com/rajak73/pushfuse) · [How often open-source projects miss a time limit](https://github.com/rajak73/pushfuse/blob/main/docs/survey.md)
 
 ## 🚀 Live products
 
@@ -107,7 +121,6 @@ flowchart LR
 
 | Tool | What it does |
 | --- | --- |
-| [pushfuse](https://github.com/rajak73/pushfuse) | A fuse for your CI bill: shows what one push can cost on GitHub Actions, and stops coding agents that push too often. Try `npx github:rajak73/pushfuse scan` in any repo |
 | [Readback](https://rajak73.github.io/readback/) · [code](https://github.com/rajak73/readback) | Reads a translated novel back in the author's language and ranks the lines a native reader should check first |
 | [Visit Check](https://rajak73.github.io/visit-check/) · [code](https://github.com/rajak73/visit-check) | Checks US home care claims against visit records before billing, using Missouri's published reasons |
 | [Solar Care](https://rajak73.github.io/solar-care/) · [code](https://github.com/rajak73/solar-care) | Shows a rooftop solar installer in India which homes need attention today: open complaints, weak systems and visits due |
@@ -119,7 +132,7 @@ flowchart LR
 ## 🌍 Open-source contributions
 
 - **Weblate** · [#23474](https://github.com/WeblateOrg/weblate/pull/23474) Track flag changes when adding an existing glossary term (merged ✅)
-- **Weblate** · [#23502](https://github.com/WeblateOrg/weblate/pull/23502) Reject untranslatable and forbidden flags when adding a glossary term
+- **Weblate** · [#23502](https://github.com/WeblateOrg/weblate/pull/23502) Reject untranslatable and forbidden flags when adding a glossary term (merged ✅)
 - **WXT** · [#2814](https://github.com/wxt-dev/wxt/pull/2814) Watch several storage keys with one `storage.watch` call
 - **Decap CMS** · [#8119](https://github.com/decaporg/decap-cms/pull/8119) Let widgets set a default value for new entries (merged ✅)
 - **AlaSQL** · [#3218](https://github.com/AlaSQL/alasql/pull/3218) Fix `SHOW COLUMNS` and `ALTER TABLE` on IndexedDB tables
