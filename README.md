@@ -33,7 +33,7 @@ Try it in any repository that uses GitHub Actions. This command only reads your 
 npx github:rajak73/pushfuse scan
 ```
 
-→ [Add it to a workflow](https://github.com/marketplace/actions/pushfuse) · [Code and docs](https://github.com/rajak73/pushfuse) · [How often open-source projects miss a time limit](https://github.com/rajak73/pushfuse/blob/main/docs/survey.md)
+→ [Add it to a workflow](https://github.com/marketplace/actions/pushfuse) · [Code and docs](https://github.com/rajak73/pushfuse) · [35 of 39 popular projects have CI jobs with no time limit](https://rajak73.github.io/pushfuse/)
 
 ## 🚀 Live products
 
