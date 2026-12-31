@@ -12,7 +12,7 @@
   </linearGradient>
   <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
   <clipPath id="card"><rect width="1200" height="300" rx="22"/></clipPath>
-  <clipPath id="t0"><rect x="80" y="170" height="44" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.0000;0.1000;0.2071;0.2357;1" values="0;0;620;620;0;0"/></rect></clipPath>
+  <clipPath id="t0"><rect x="80" y="170" height="44" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.0000;0.1000;0.2071;0.2357;1" values="0;0;457;457;0;0"/></rect></clipPath>
   <clipPath id="t1"><rect x="80" y="170" height="44" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.2500;0.3500;0.4571;0.4857;1" values="0;0;522;522;0;0"/></rect></clipPath>
   <clipPath id="t2"><rect x="80" y="170" height="44" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.5000;0.6000;0.7071;0.7357;1" values="0;0;587;587;0;0"/></rect></clipPath>
   <clipPath id="t3"><rect x="80" y="170" height="44" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.7500;0.8500;0.9571;0.9857;1" values="0;0;636;636;0;0"/></rect></clipPath>
@@ -36,8 +36,8 @@
 </g>
 <g font-family="'Fira Code', 'JetBrains Mono', Consolas, Menlo, monospace" font-size="27" fill="#e2e8f0">
 <text x="56" y="203" fill="#22d3ee">&gt;</text>
-<text x="80" y="203" clip-path="url(#t0)">Full-stack Software Engineer @ NxtWave</text>
-<rect y="181" width="3" height="28" fill="#22d3ee"><animate attributeName="x" dur="14.0s" repeatCount="indefinite" keyTimes="0;0.0000;0.1000;0.2071;0.2357;1" values="80;80;700;700;80;80"/><animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0000;0.2357" values="0;1;0"/></rect>
+<text x="80" y="203" clip-path="url(#t0)">Full-stack Software Engineer</text>
+<rect y="181" width="3" height="28" fill="#22d3ee"><animate attributeName="x" dur="14.0s" repeatCount="indefinite" keyTimes="0;0.0000;0.1000;0.2071;0.2357;1" values="80;80;537;537;80;80"/><animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0000;0.2357" values="0;1;0"/></rect>
 <text x="80" y="203" clip-path="url(#t1)">I build SaaS products end to end</text>
 <rect y="181" width="3" height="28" fill="#22d3ee"><animate attributeName="x" dur="14.0s" repeatCount="indefinite" keyTimes="0;0.2500;0.3500;0.4571;0.4857;1" values="80;80;602;602;80;80"/><animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.2500;0.4857" values="0;1;0"/></rect>
 <text x="80" y="203" clip-path="url(#t2)">1,200+ problems solved · CodeChef 3★</text>

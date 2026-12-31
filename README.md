@@ -13,7 +13,7 @@
 
 ## About me
 
-- 💼 Associate Software Engineer at NxtWave, building full-stack web applications
+- 💼 I build full-stack products and developer tools. Previously an Associate Software Engineer at NxtWave
 - 🎓 B.Tech in Computer Science, NIT Patna (2026)
 - 🛠️ I like owning a product from schema to release: auth, multi-tenancy, offline sync, tests and CI
 - 🧠 I also evaluate and write benchmark tasks for AI models across coding, maths, physics and chemistry
