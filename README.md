@@ -27,7 +27,7 @@
 
 [![On GitHub Marketplace](https://img.shields.io/badge/GitHub_Marketplace-pushfuse-f97316?logo=github&logoColor=white)](https://github.com/marketplace/actions/pushfuse) [![Latest release](https://img.shields.io/github/v/release/rajak73/pushfuse?label=release&color=3b82f6)](https://github.com/rajak73/pushfuse/releases/latest) [![CI](https://github.com/rajak73/pushfuse/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rajak73/pushfuse/actions/workflows/ci.yml)
 
-Try it in any repository that uses GitHub Actions. This command only reads your workflow files and changes nothing:
+**[Check any public repository in your browser](https://rajak73.github.io/pushfuse/check/)**, or run this inside a clone. It only reads your workflow files and changes nothing:
 
 ```sh
 npx github:rajak73/pushfuse scan
