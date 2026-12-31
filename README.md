@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rajakumar-nitp/"><img src="https://img.shields.io/badge/LinkedIn-rajakumar--nitp-0a66c2?style=for-the-badge" alt="LinkedIn: rajakumar-nitp"/></a>
+  <a href="https://github.com/rajak73/rajak73/blob/main/assets/Raja_Kumar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-16a34a?style=for-the-badge" alt="Resume (PDF)"/></a>
 </p>
 
 ## About me
