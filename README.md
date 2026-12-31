@@ -8,8 +8,9 @@
   <img src="https://img.shields.io/badge/Open_source_PRs-5_%C2%B7_3_merged-ec4899?style=for-the-badge&logo=git&logoColor=white" alt="Open-source PRs: 5, 3 merged"/>
 </p>
 
-<!-- CONTACT LINKS: add email, LinkedIn, resume, CodeChef and Codeforces badges here
-     (same shields.io style as the badges above). Owner to supply the URLs. -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/rajakumar-nitp/"><img src="https://img.shields.io/badge/LinkedIn-rajakumar--nitp-0a66c2?style=for-the-badge" alt="LinkedIn: rajakumar-nitp"/></a>
+</p>
 
 ## About me
 
